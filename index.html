@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Receitas - Tema RPG</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="layout">
+    <aside id="menu">
+      <h3>Receitas</h3>
+      <div id="listaComidas"></div>
+    </aside>
+
+    <main id="content">
+
+      <div id="header">
+        <div id="tituloArea">
+          <h1 id="tituloTabela">Selecione uma receita</h1>
+          <div id="tituloInfo" class="hidden"></div>
+        </div>
+      </div>
+
+      <div id="tableWrapper">
+        <table id="tabela" style="display:none;">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Quantidade</th>
+              <th>Quantidade Múltipla</th>
+              <th>Valor Unit.</th>
+              <th>Valor Total</th>
+            </tr>
+          </thead>
+
+          <tbody id="tabelaCorpo"></tbody>
+
+          <tfoot>
+            <tr>
+              <th colspan="4" style="text-align:right;">Total Geral:</th>
+              <th id="totalGeral">0</th>
+            </tr>
+          </tfoot>
+        </table>
+
+        <!-- 🔥 Multiplicador agora centralizado abaixo da tabela -->
+        <div id="controls">
+          <label for="multiplicador">Multiplicar por</label>
+          <input id="multiplicador" type="number" min="1" value="1" />
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
